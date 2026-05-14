@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora de Áreas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Calculadora de Áreas</h1>
+
+  <div class="container">
+    <!-- Círculo -->
+    <section>
+      <h2>Círculo</h2>
+      <label for="radio">Radio:</label>
+      <input type="number" id="radio" placeholder="Ingrese el radio">
+      <button onclick="calcularCirculo()">Calcular Área</button>
+      <p id="resultadoCirculo"></p>
+    </section>
+
+    <!-- Triángulo -->
+    <section>
+      <h2>Triángulo</h2>
+      <label for="base">Base:</label>
+      <input type="number" id="base" placeholder="Ingrese la base">
+      <label for="altura">Altura:</label>
+      <input type="number" id="altura" placeholder="Ingrese la altura">
+      <button onclick="calcularTriangulo()">Calcular Área</button>
+      <p id="resultadoTriangulo"></p>
+    </section>
+
+    <!-- Rectángulo -->
+    <section>
+      <h2>Rectángulo</h2>
+      <label for="ladoA">Lado A:</label>
+      <input type="number" id="ladoA" placeholder="Ingrese lado A">
+      <label for="ladoB">Lado B:</label>
+      <input type="number" id="ladoB" placeholder="Ingrese lado B">
+      <button onclick="calcularRectangulo()">Calcular Área</button>
+      <p id="resultadoRectangulo"></p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
